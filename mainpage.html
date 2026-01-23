@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Micro-organism Activity</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=coronavirus" />
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="lnav">
+            <h1><span class="material-symbols-outlined">coronavirus</span> Micro-organisms</h1>
+        </div>
+        <div class="rnav">
+            <a href="">HomePage</a>
+            <a href="">Rules</a>
+            <a href="">Inspired By</a>
+            <a href="">Credits</a>
+        </div>
+    </nav>
+    <main class="mainpage">
+        <section class="sec1">
+            <div class="s1l">
+                <h1>A Project By </h1>
+                <h1>
+                    <span id="element"></span>
+                </h1>
+            </div>
+            <hr class="secdivmid">
+            <div class="s1r">
+                <h1>Antibiotic Strike</h1>
+                <hr width="500" color="006b7e">
+                <br>
+                <p>A game inspired by a variety of space-ship shooter games, designed on HTML-5 and CSS-3, with JS being
+                    used for allowing it to function. This game is used to represent how antibiotics effectively enter
+                    and kill pathogens in the body, with a Antibiotic Pill Bottle used as a shooter and microbes with
+                    various sizes, colors and positions coming into frame, and the player using the bullets (pill)
+                    thrown by the bottle to kill them.</p>
+            </div>
+        </section>
+        <hr class="maindivhr">
+        <section class="sec2">
+            <div class="sec2content">
+                <h1>RULES</h1>
+                <ul>
+                    <li>Use Arrow Keys or A and D key for movement</li>
+                    <li>Use Spacebar for Shooting</li>
+                    <li>Every pathogen passing through does 15HP of damage.</li>
+                    <li>Every pathogen that hits the shooter does 10HP of damage</li>
+                    <li>Enjoy!</li>
+                </ul>
+                <br><br><br>
+                <button id="playbtn"><a href="Game.html" target="_blank">PLAY!</a></button>
+            </div>
+        </section>
+        <hr class="maindivhr">
+        <section class="sec3">
+            <div class="sec2content">
+                <h1>Inspired by-</h1>
+                <p>Inspired by the work put in by Alexander Fleming and supporting scientists to make antibiotics - A
+                    true lifesaver. Antibiotics were the first real solution to diseases, and since penicilin was
+                    invented, it has helped save millions, if not billions of lives till
+                    today! <br> Also inspired by Aryan's love for games.</p>
+            </div>
+        </section>
+    </main>
+
+    <Footer>
+        <div class="footl">
+            <h1><span class="material-symbols-outlined">coronavirus</span> Micro-organisms Project</h1>
+            <br>
+            <p>Credits- <br>
+                Idea - Shourrya Parse <br>
+                Implementation - Aryan Saxena <br>
+                Presentation - <br>
+                Stationary - <br>
+                Leadership - Pratham Aloney <br>
+            </p>
+
+        </div>
+        <div class="footr">
+            <ul>
+                <br>Copyright &copy; 2026| Aryan Saxena
+                <br><a href="https://github.com/AryanSaxenaOfficial/micro-organism_activity">Git Repo - here</a>
+                <br>Please give credit if using our code.
+            </ul>
+        </div>
+    </Footer>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['Aryan Saxena,', 'Pratham Aloney,', 'Aryan Patil,', 'Shourrya Parse,', 'Krushna Dhore,'],
+            typeSpeed: 30,
+            backSpeed: 20,
+            backDelay: 1500,
+            loop: true
+        });
+    </script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            font-family: 'Arial', sans-serif;
+            overflow-x: hidden;
+            color: #00d9ff;
+            border-left: 3px solid #00d9ff;
+            border-right: 3px solid #00d9ff;
+            border-bottom: 3px solid #00d9ff;
+            box-shadow: inset 0 0 20px 15px rgb(19, 2, 46);
+        }
+
+        nav {
+            display: flex;
+            position: sticky;
+            top: 0;
+            align-items: center;
+            justify-content: space-between;
+            padding: 2vh 2vw;
+            border-bottom: 3px solid #00d9ff;
+            border-top: 3px solid #00d9ff;
+            box-shadow: 0 0 30px rgba(0, 217, 255, 0.3);
+            color: #00d9ff;
+            background: linear-gradient(180deg, #0f3460 0%, #1a1a2e 100%);
+            z-index: 100;
+        }
+
+        nav .lnav {
+            width: auto;
+            max-width: 50%;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav .lnav h1 {
+            font-size: clamp(14px, 3vw, 24px);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        nav .rnav {
+            display: flex;
+            justify-content: space-around;
+            gap: clamp(10px, 2vw, 30px);
+            width: auto;
+        }
+
+        nav .rnav a {
+            color: #00d9ff;
+            text-decoration: none;
+            font-size: clamp(12px, 2vw, 16px);
+            white-space: nowrap;
+        }
+
+        main section {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .sec1 {
+            font-size: clamp(1.2rem, 3vw, 2.1rem);
+            min-height: 98vh;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+
+        .sec1 .s1l {
+            width: 100%;
+            max-width: 50vw;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-around;
+            padding: 20px;
+        }
+
+        .sec1 .s1r {
+            max-width: 50vw;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .s1r h1 {
+            font-size: clamp(1.5rem, 4vw, 2.1rem);
+        }
+
+        .s1r p {
+            width: 100%;
+            max-width: 600px;
+            font-size: clamp(0.9rem, 2vw, 1.2rem);
+            line-height: 1.6;
+        }
+
+        .secdivmid {
+            height: 75vh;
+            color: #006b7e;
+        }
+
+        .maindivhr {
+            width: 90vw;
+            margin-left: 5vw;
+            margin-right: 5vw;
+        }
+
+        .sec2 {
+            font-size: clamp(1.2rem, 3vw, 2.1rem);
+            min-height: 98vh;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            padding: 20px;
+        }
+
+        .sec2content {
+            color: #00d9ff;
+            font-size: clamp(14px, 2.5vw, 20px);
+            font-weight: bold;
+            display: flex;
+            flex-direction: column;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+            background: linear-gradient(180deg, #0f3460 0%, #1a1a2e 100%);
+            border: 3px solid #00d9ff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 0 30px rgba(0, 217, 255, 0.3);
+            padding: clamp(20px, 5vw, 5vw);
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+            height: fit-content;
+        }
+
+        #playbtn {
+            background: none;
+            border: none;
+            padding: clamp(10px, 2vh, 2vh);
+            color: #ff4757;
+            font-size: clamp(1rem, 2vw, 1.2rem);
+            width: fit-content;
+            border-radius: 50px;
+            box-shadow: 0 0 7px 2px #00d9ff, inset 0 0 7px 4px #006b7e;
+            align-self: center;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        #playbtn:hover {
+            transform: scale(1.05);
+        }
+
+        #playbtn a {
+            color: #ff4757;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .sec2 h1 {
+            color: #ff4757;
+            text-decoration: underline;
+            margin-bottom: 4vh;
+            align-self: center;
+            font-size: clamp(1.5rem, 4vw, 2.1rem);
+        }
+
+        .sec2 ul li {
+            margin-top: 2vh;
+            margin-bottom: 2vh;
+            font-size: clamp(0.9rem, 2vw, 1rem);
+        }
+
+        .sec3 {
+            font-size: clamp(1.2rem, 3vw, 2.1rem);
+            min-height: 68vh;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            padding: 20px;
+        }
+
+        .sec3 h1 {
+            color: #ff4757;
+            text-decoration: underline;
+            margin-bottom: 4vh;
+            align-self: center;
+            font-size: clamp(1.5rem, 4vw, 2.1rem);
+        }
+
+        .sec3 p {
+            font-size: clamp(0.9rem, 2vw, 1rem);
+            line-height: 1.6;
+        }
+
+        footer {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            min-height: 20vh;
+            background-color: rgb(90, 84, 100);
+            padding: 20px;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .footl {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            width: 100%;
+            max-width: 500px;
+        }
+
+        .footl h1 {
+            font-size: clamp(1rem, 3vw, 1.5rem);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .footl p {
+            font-size: clamp(0.8rem, 2vw, 1rem);
+            line-height: 1.6;
+        }
+
+        .footr {
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .footr ul {
+            list-style: none;
+            font-size: clamp(0.8rem, 2vw, 1rem);
+            line-height: 1.8;
+        }
+
+        .footr a {
+            color: #00d9ff;
+        }
+
+        /* Large screen breakpoint */
+        @media (max-width: 1728px) {
+            .secdivmid {
+                display: none;
+            }
+
+            .sec1 {
+                flex-direction: column-reverse;
+            }
+        }
+
+        /* Tablet breakpoint */
+        @media (max-width: 1024px) {
+
+            .sec1 .s1l,
+            .sec1 .s1r {
+                max-width: 100%;
+            }
+
+            .secdivmid {
+                display: none;
+            }
+
+            .sec2content {
+                width: 90%;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .sec1 {
+                flex-direction: column;
+            }
+        }
+
+        /* Mobile breakpoint */
+        @media (max-width: 768px) {
+            body {
+                border-left-width: 2px;
+                border-right-width: 2px;
+                border-bottom-width: 2px;
+            }
+
+            nav {
+                padding: 15px 10px;
+                border-width: 2px;
+            }
+
+            nav .lnav h1 {
+                font-size: clamp(12px, 4vw, 18px);
+            }
+
+            nav .rnav {
+                flex-wrap: wrap;
+                gap: 8px;
+            }
+
+            nav .rnav a {
+                font-size: clamp(10px, 2.5vw, 14px);
+            }
+
+            .sec1,
+            .sec2,
+            .sec3 {
+                padding: 15px;
+            }
+
+            .sec2content {
+                padding: 20px;
+                width: 95%;
+                border-width: 2px;
+            }
+
+            footer {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footl,
+            .footr {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .s1r p {
+                font-size: clamp(0.85rem, 2.5vw, 1rem);
+            }
+        }
+
+        /* Small mobile breakpoint */
+        @media (max-width: 480px) {
+
+            nav .lnav,
+            nav .rnav {
+                width: auto;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            nav .lnav {
+                max-width: 100%;
+            }
+
+            nav .rnav {
+                justify-content: center;
+            }
+
+            .sec1 .s1l,
+            .sec1 .s1r {
+                padding: 10px;
+            }
+
+            .maindivhr {
+                width: 95vw;
+                margin-left: 2.5vw;
+                margin-right: 2.5vw;
+            }
+        }
+    </style>
+</body>
+
+</html>
